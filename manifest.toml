@@ -7,7 +7,7 @@ name = "Pretix"
 description.en = "Ticket shop for conferences, festivals, concerts..."
 description.fr = "Billetterie pour conférences, festivals, concerts..."
 
-version = "2026.10.2-1~ynh1"
+version = "2026.10.2~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/pretix/pretix/archive/refs/tags/v2026.10.2-1.tar.gz"
-    sha256 = "263ccda244d63dac5ed2d6014f46427e8b07eff4222358f2579f04a8e855ccb5"
+    url = "https://github.com/pretix/pretix/archive/refs/tags/v2026.10.2.tar.gz"
+    sha256 = "821ddf1ba1681707db76e1d5776659562e206fd5939a4315f5b02a7d1bbc7c99"
     autoupdate.strategy = "latest_github_tag"
     prefetch = false
 
