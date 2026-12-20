@@ -7,7 +7,7 @@ name = "Pretix"
 description.en = "Ticket shop for conferences, festivals, concerts..."
 description.fr = "Billetterie pour conférences, festivals, concerts..."
 
-version = "2026.10.2-1~ynh1"
+version = "2026.10.2~ynh1"
 
 maintainers = ["eric_G"]
 
