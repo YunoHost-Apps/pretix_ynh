@@ -21,7 +21,7 @@ tz=$(timedatectl show --value --property=Timezone)
 pyshort=$(python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')
 
 app_version="$(ynh_app_upstream_version)"
-app_version="${app_version//-/.}"
+app_version="${app_version%-*}"
 
 #=================================================
 # STOP SYSTEMD SERVICE
